@@ -29,6 +29,12 @@ const PROXY_GROUP_ORDER = [
 
 可以填写全部组名，也可以只列出想排在前面的组。未列出的组按原有相对顺序排在后面。订阅中没有的组名会跳过，重复填写时以首次出现的位置为准。保存脚本后重新选中订阅。
 
+## Quantumult X 远程分流规则
+
+将 [AI-Supplement.list 的 Raw 地址](https://raw.githubusercontent.com/ukonic/AIrules/main/AI-Supplement.list) 添加到 Quantumult X 的分流规则资源中。规则默认指向 `AI专用`。如果使用其他策略组，在导入时用 `force-policy` 指定实际的组名。
+
+Quantumult X 的 `.list` 和 Clash Verge Rev 的 `.yaml` 都包含 Grok 和 Grok Bot 的补充域名，涵盖网页和客户端用到的共享登录、生成内容及 Bot 云电脑连接。
+
 ## 分流架构
 
 | 策略组 | 类型 | 内容 |

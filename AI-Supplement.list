@@ -23,3 +23,12 @@ HOST,hatch.metaaivm.com,AI专用
 # Grok
 HOST-SUFFIX,grok.com,AI专用
 HOST-SUFFIX,x.ai,AI专用
+HOST-SUFFIX,grokusercontent.com,AI专用
+HOST,accounts.spacexsi.com,AI专用
+
+# Grok Bot
+HOST-SUFFIX,cursor.com,AI专用
+HOST-SUFFIX,cursor.sh,AI专用
+HOST-SUFFIX,cursorvm.com,AI专用
+HOST-SUFFIX,cursor-cdn.com,AI专用
+HOST-SUFFIX,cursorapi.com,AI专用
