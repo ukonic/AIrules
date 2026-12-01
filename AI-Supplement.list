@@ -25,6 +25,8 @@ HOST-SUFFIX,grok.com,AI专用
 HOST-SUFFIX,x.ai,AI专用
 HOST-SUFFIX,grokusercontent.com,AI专用
 HOST,accounts.spacexsi.com,AI专用
+HOST-SUFFIX,grok-sandbox.com,AI专用
+HOST,groktpcontent.com,AI专用
 
 # Grok Bot
 HOST-SUFFIX,cursor.com,AI专用
